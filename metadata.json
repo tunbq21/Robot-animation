@@ -1,0 +1,6 @@
+{
+  "name": "Sci-Fi Photo Motion & Video Generator",
+  "description": "Transform robot photos into realistic animated videos with realistic depth motion, glowing effects, dynamic cameras, and epic background music soundtrack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
